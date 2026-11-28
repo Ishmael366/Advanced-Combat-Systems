@@ -1,0 +1,1 @@
+"C:\Program Files\Epic Games\UE_4.25\Engine\Binaries\Win64\UE4Editor.exe" "C:\Users\ninju\Documents\Unreal Projects\AGREXport\AGREXport.uproject" -game -nosteam

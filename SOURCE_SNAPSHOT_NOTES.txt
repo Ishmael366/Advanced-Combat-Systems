@@ -1,0 +1,3 @@
+Public tutorial project source copied from https://dev.azure.com/SuperSeriousStudio/AGRTutorials/_git/AGRTutorials
+Commit: d7d5517af71e34566bd93487e512b0b686fd6e09
+Original source notices retained. Runtime verification and playable demo work are deferred.
